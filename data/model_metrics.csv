@@ -1,0 +1,5 @@
+Algorithm,Training Accuracy,Test Accuracy
+Logistic Regression,0.846,0.833
+SVM,0.848,0.833
+Decision Tree,0.877,0.833
+KNN,0.848,0.833

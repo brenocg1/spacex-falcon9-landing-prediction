@@ -1,0 +1,346 @@
+{
+  "api_rows": 107,
+  "api_source": "ibm_static",
+  "api_columns": [
+    "static_fire_date_utc",
+    "static_fire_date_unix",
+    "tbd",
+    "net",
+    "window",
+    "rocket",
+    "success",
+    "details",
+    "crew",
+    "ships",
+    "capsules",
+    "payloads",
+    "launchpad",
+    "auto_update",
+    "failures",
+    "flight_number",
+    "name",
+    "date_utc",
+    "date_unix",
+    "date_local"
+  ],
+  "scrape_rows": 331,
+  "scrape_source": "wikipedia_live",
+  "scrape_columns": [
+    "Flight No.",
+    "Date and time (UTC)",
+    "Version, booster[j]",
+    "Launch site",
+    "Payload[k]",
+    "Payload mass",
+    "Orbit",
+    "Customer",
+    "Launch outcome",
+    "Booster landing"
+  ],
+  "launch_counts": {
+    "CCAFS SLC 40": 55,
+    "KSC LC 39A": 22,
+    "VAFB SLC 4E": 13
+  },
+  "orbit_counts": {
+    "GTO": 27,
+    "ISS": 21,
+    "VLEO": 14,
+    "PO": 9,
+    "LEO": 7,
+    "SSO": 5,
+    "MEO": 3,
+    "HEO": 1,
+    "ES-L1": 1,
+    "SO": 1
+  },
+  "landing_outcomes": {
+    "True ASDS": 41,
+    "None None": 19,
+    "True RTLS": 14,
+    "False ASDS": 6,
+    "True Ocean": 5,
+    "False Ocean": 2,
+    "None ASDS": 2,
+    "False RTLS": 1
+  },
+  "success_rate": 0.6666666666666666,
+  "bad_outcomes": [
+    "False Ocean",
+    "None None",
+    "None ASDS",
+    "False RTLS",
+    "False ASDS"
+  ],
+  "orbit_success": {
+    "ES-L1": 100.0,
+    "GEO": 100.0,
+    "HEO": 100.0,
+    "SSO": 100.0,
+    "VLEO": 85.7,
+    "LEO": 71.4,
+    "PO": 66.7,
+    "MEO": 66.7,
+    "ISS": 61.9,
+    "GTO": 51.9,
+    "SO": 0.0
+  },
+  "yearly_success": {
+    "2010": 0.0,
+    "2012": 0.0,
+    "2013": 0.0,
+    "2014": 33.3,
+    "2015": 33.3,
+    "2016": 62.5,
+    "2017": 83.3,
+    "2018": 61.1,
+    "2019": 90.0,
+    "2020": 84.2
+  },
+  "sql": {
+    "unique_launch_sites": [
+      {
+        "Launch_Site": "CCAFS LC-40"
+      },
+      {
+        "Launch_Site": "VAFB SLC-4E"
+      },
+      {
+        "Launch_Site": "KSC LC-39A"
+      },
+      {
+        "Launch_Site": "CCAFS SLC-40"
+      }
+    ],
+    "cca_sites": [
+      {
+        "Date": "2010-06-04",
+        "Time (UTC)": "18:45:00",
+        "Booster_Version": "F9 v1.0  B0003",
+        "Launch_Site": "CCAFS LC-40",
+        "Payload": "Dragon Spacecraft Qualification Unit",
+        "PAYLOAD_MASS__KG_": 0,
+        "Orbit": "LEO",
+        "Customer": "SpaceX",
+        "Mission_Outcome": "Success",
+        "Landing_Outcome": "Failure (parachute)"
+      },
+      {
+        "Date": "2010-12-08",
+        "Time (UTC)": "15:43:00",
+        "Booster_Version": "F9 v1.0  B0004",
+        "Launch_Site": "CCAFS LC-40",
+        "Payload": "Dragon demo flight C1, two CubeSats, barrel of Brouere cheese",
+        "PAYLOAD_MASS__KG_": 0,
+        "Orbit": "LEO (ISS)",
+        "Customer": "NASA (COTS) NRO",
+        "Mission_Outcome": "Success",
+        "Landing_Outcome": "Failure (parachute)"
+      },
+      {
+        "Date": "2012-05-22",
+        "Time (UTC)": "7:44:00",
+        "Booster_Version": "F9 v1.0  B0005",
+        "Launch_Site": "CCAFS LC-40",
+        "Payload": "Dragon demo flight C2",
+        "PAYLOAD_MASS__KG_": 525,
+        "Orbit": "LEO (ISS)",
+        "Customer": "NASA (COTS)",
+        "Mission_Outcome": "Success",
+        "Landing_Outcome": "No attempt"
+      },
+      {
+        "Date": "2012-10-08",
+        "Time (UTC)": "0:35:00",
+        "Booster_Version": "F9 v1.0  B0006",
+        "Launch_Site": "CCAFS LC-40",
+        "Payload": "SpaceX CRS-1",
+        "PAYLOAD_MASS__KG_": 500,
+        "Orbit": "LEO (ISS)",
+        "Customer": "NASA (CRS)",
+        "Mission_Outcome": "Success",
+        "Landing_Outcome": "No attempt"
+      },
+      {
+        "Date": "2013-03-01",
+        "Time (UTC)": "15:10:00",
+        "Booster_Version": "F9 v1.0  B0007",
+        "Launch_Site": "CCAFS LC-40",
+        "Payload": "SpaceX CRS-2",
+        "PAYLOAD_MASS__KG_": 677,
+        "Orbit": "LEO (ISS)",
+        "Customer": "NASA (CRS)",
+        "Mission_Outcome": "Success",
+        "Landing_Outcome": "No attempt"
+      }
+    ],
+    "nasa_total_payload": [
+      {
+        "total_payload": 107010
+      }
+    ],
+    "avg_payload_f9_v1_1": [
+      {
+        "avg_payload": 2534.6666666666665
+      }
+    ],
+    "first_successful_ground_landing": [
+      {
+        "first_date": "2015-12-22"
+      }
+    ],
+    "drone_ship_4000_6000": [
+      {
+        "Booster_Version": "F9 FT B1022"
+      },
+      {
+        "Booster_Version": "F9 FT B1026"
+      },
+      {
+        "Booster_Version": "F9 FT  B1021.2"
+      },
+      {
+        "Booster_Version": "F9 FT  B1031.2"
+      }
+    ],
+    "mission_outcomes": [
+      {
+        "Mission_Outcome": "Failure (in flight)",
+        "count": 1
+      },
+      {
+        "Mission_Outcome": "Success",
+        "count": 98
+      },
+      {
+        "Mission_Outcome": "Success ",
+        "count": 1
+      },
+      {
+        "Mission_Outcome": "Success (payload status unclear)",
+        "count": 1
+      }
+    ],
+    "max_payload_boosters": [
+      {
+        "Booster_Version": "F9 B5 B1048.4"
+      },
+      {
+        "Booster_Version": "F9 B5 B1049.4"
+      },
+      {
+        "Booster_Version": "F9 B5 B1051.3"
+      },
+      {
+        "Booster_Version": "F9 B5 B1056.4"
+      },
+      {
+        "Booster_Version": "F9 B5 B1048.5"
+      },
+      {
+        "Booster_Version": "F9 B5 B1051.4"
+      },
+      {
+        "Booster_Version": "F9 B5 B1049.5"
+      },
+      {
+        "Booster_Version": "F9 B5 B1060.2 "
+      },
+      {
+        "Booster_Version": "F9 B5 B1058.3 "
+      },
+      {
+        "Booster_Version": "F9 B5 B1051.6"
+      }
+    ],
+    "failed_2015": [
+      {
+        "Booster_Version": "F9 v1.1 B1012",
+        "Launch_Site": "CCAFS LC-40",
+        "Landing_Outcome": "Failure (drone ship)"
+      },
+      {
+        "Booster_Version": "F9 v1.1 B1015",
+        "Launch_Site": "CCAFS LC-40",
+        "Landing_Outcome": "Failure (drone ship)"
+      }
+    ],
+    "rank_landing_2010_2017": [
+      {
+        "Landing_Outcome": "No attempt",
+        "count": 10
+      },
+      {
+        "Landing_Outcome": "Success (drone ship)",
+        "count": 5
+      },
+      {
+        "Landing_Outcome": "Failure (drone ship)",
+        "count": 5
+      },
+      {
+        "Landing_Outcome": "Success (ground pad)",
+        "count": 3
+      },
+      {
+        "Landing_Outcome": "Controlled (ocean)",
+        "count": 3
+      },
+      {
+        "Landing_Outcome": "Uncontrolled (ocean)",
+        "count": 2
+      },
+      {
+        "Landing_Outcome": "Failure (parachute)",
+        "count": 2
+      },
+      {
+        "Landing_Outcome": "Precluded (drone ship)",
+        "count": 1
+      }
+    ]
+  },
+  "proximity_km": {
+    "Coastline": 1.95,
+    "Railway": 1.93,
+    "Highway": 2.25
+  },
+  "best_dash_site": "KSC LC-39A",
+  "best_dash_ratio": 0.7692307692307693,
+  "model_metrics": [
+    {
+      "Algorithm": "Logistic Regression",
+      "Training Accuracy": 0.846,
+      "Test Accuracy": 0.833
+    },
+    {
+      "Algorithm": "SVM",
+      "Training Accuracy": 0.848,
+      "Test Accuracy": 0.833
+    },
+    {
+      "Algorithm": "Decision Tree",
+      "Training Accuracy": 0.877,
+      "Test Accuracy": 0.833
+    },
+    {
+      "Algorithm": "KNN",
+      "Training Accuracy": 0.848,
+      "Test Accuracy": 0.833
+    }
+  ],
+  "best_model": "Decision Tree",
+  "best_test_accuracy": 0.833,
+  "confusion_matrix": [
+    [
+      3,
+      3
+    ],
+    [
+      0,
+      12
+    ]
+  ],
+  "test_accuracy_score": 0.8333333333333334,
+  "best_train_accuracy": 0.877
+}
