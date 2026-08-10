@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_0315fa9877c59b1532485103c8c02203 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    <div style="position:fixed; bottom:24px; left:24px; z-index:9999; background:white;padding:10px 14px; border:2px solid #0b1f3a; border-radius:4px; font-size:14px"><b>Landing outcome</b><br><span style="color:green; font-size:18px">&#9679;</span> Success &nbsp;<span style="color:red; font-size:18px">&#9679;</span> Failure</div>
+    
+            <div class="folium-map" id="map_0315fa9877c59b1532485103c8c02203" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_0315fa9877c59b1532485103c8c02203 = L.map(
+                "map_0315fa9877c59b1532485103c8c02203",
+                {
+                    center: [28.562491863030303, -80.57724268757578],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_3125a7f0f0eb35afe6e3a8e3a3d1f4ef = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_3125a7f0f0eb35afe6e3a8e3a3d1f4ef.addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+            var circle_marker_9d040c2a3f3b6c4ba5f7a86497e4db02 = L.circleMarker(
+                [28.56230197, -80.57335648],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_97a5e7dabb8c557c84f37a2a9c03ca04 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_748e26cf15667ae77b5b6daca5a710f3 = $(`<div id="html_748e26cf15667ae77b5b6daca5a710f3" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_97a5e7dabb8c557c84f37a2a9c03ca04.setContent(html_748e26cf15667ae77b5b6daca5a710f3);
+            
+        
+
+        circle_marker_9d040c2a3f3b6c4ba5f7a86497e4db02.bindPopup(popup_97a5e7dabb8c557c84f37a2a9c03ca04)
+        ;
+
+        
+    
+    
+            var circle_marker_248a77db0c07484b066d35e38103518d = L.circleMarker(
+                [28.56430197, -80.57389237838487],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_e9a941eb98b8714c698e4b024d4cc732 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53536ce5a7c4f24fba0883563d06c2c8 = $(`<div id="html_53536ce5a7c4f24fba0883563d06c2c8" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_e9a941eb98b8714c698e4b024d4cc732.setContent(html_53536ce5a7c4f24fba0883563d06c2c8);
+            
+        
+
+        circle_marker_248a77db0c07484b066d35e38103518d.bindPopup(popup_e9a941eb98b8714c698e4b024d4cc732)
+        ;
+
+        
+    
+    
+            var circle_marker_eda244f8bb3d3357000e4295e1906487 = L.circleMarker(
+                [28.565766071615137, -80.57535648000001],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_51cba216f5af174d2e8802e64615d623 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_beb3d027fbe02e0a5e190fa24b1be837 = $(`<div id="html_beb3d027fbe02e0a5e190fa24b1be837" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_51cba216f5af174d2e8802e64615d623.setContent(html_beb3d027fbe02e0a5e190fa24b1be837);
+            
+        
+
+        circle_marker_eda244f8bb3d3357000e4295e1906487.bindPopup(popup_51cba216f5af174d2e8802e64615d623)
+        ;
+
+        
+    
+    
+            var circle_marker_1075593c5eab4cde943d1923dc1d63dc = L.circleMarker(
+                [28.56630197, -80.57735648],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_dcc73bb1b35b9d2610a59a0ed03d8e4c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_152f7edf00d2dc284c22aca485b06d86 = $(`<div id="html_152f7edf00d2dc284c22aca485b06d86" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_dcc73bb1b35b9d2610a59a0ed03d8e4c.setContent(html_152f7edf00d2dc284c22aca485b06d86);
+            
+        
+
+        circle_marker_1075593c5eab4cde943d1923dc1d63dc.bindPopup(popup_dcc73bb1b35b9d2610a59a0ed03d8e4c)
+        ;
+
+        
+    
+    
+            var circle_marker_f72ac3853bf365b9684f3c9fc4377b99 = L.circleMarker(
+                [28.565766071615137, -80.57935648],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_9ffc3573db4c88b8c10dfbff28bb511f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f18e3c4b14faa0abfa3331b9d1a89519 = $(`<div id="html_f18e3c4b14faa0abfa3331b9d1a89519" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_9ffc3573db4c88b8c10dfbff28bb511f.setContent(html_f18e3c4b14faa0abfa3331b9d1a89519);
+            
+        
+
+        circle_marker_f72ac3853bf365b9684f3c9fc4377b99.bindPopup(popup_9ffc3573db4c88b8c10dfbff28bb511f)
+        ;
+
+        
+    
+    
+            var circle_marker_96c127fff0713eceed6dc6f975688047 = L.circleMarker(
+                [28.56430197, -80.58082058161514],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_6f28aaca3578dc31682b44c42d5facf1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0cbf32f9a618b47cbbee75bbb1b16d09 = $(`<div id="html_0cbf32f9a618b47cbbee75bbb1b16d09" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_6f28aaca3578dc31682b44c42d5facf1.setContent(html_0cbf32f9a618b47cbbee75bbb1b16d09);
+            
+        
+
+        circle_marker_96c127fff0713eceed6dc6f975688047.bindPopup(popup_6f28aaca3578dc31682b44c42d5facf1)
+        ;
+
+        
+    
+    
+            var circle_marker_c85974a30b93023eff7f456cec0c74fb = L.circleMarker(
+                [28.56230197, -80.58135648000001],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_a3bd07a3d7fe102c56557b561be3e5c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8995f1ddd1ef13c9c9121766aa576899 = $(`<div id="html_8995f1ddd1ef13c9c9121766aa576899" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_a3bd07a3d7fe102c56557b561be3e5c7.setContent(html_8995f1ddd1ef13c9c9121766aa576899);
+            
+        
+
+        circle_marker_c85974a30b93023eff7f456cec0c74fb.bindPopup(popup_a3bd07a3d7fe102c56557b561be3e5c7)
+        ;
+
+        
+    
+    
+            var circle_marker_79bd32f1863298147d5e8774a4b536fe = L.circleMarker(
+                [28.56030197, -80.58082058161514],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_926e369e0b4dce53272566ae435d5c45 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2680d0a279815eda9a48fb47bd4db58c = $(`<div id="html_2680d0a279815eda9a48fb47bd4db58c" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_926e369e0b4dce53272566ae435d5c45.setContent(html_2680d0a279815eda9a48fb47bd4db58c);
+            
+        
+
+        circle_marker_79bd32f1863298147d5e8774a4b536fe.bindPopup(popup_926e369e0b4dce53272566ae435d5c45)
+        ;
+
+        
+    
+    
+            var circle_marker_d7ff57fe75168ca8f8bd80b8f231de71 = L.circleMarker(
+                [28.558837868384863, -80.57935648],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_d48e116601c173dd7b3ccc124c60293b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db89051bb1e985ff724b544ce26af67e = $(`<div id="html_db89051bb1e985ff724b544ce26af67e" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_d48e116601c173dd7b3ccc124c60293b.setContent(html_db89051bb1e985ff724b544ce26af67e);
+            
+        
+
+        circle_marker_d7ff57fe75168ca8f8bd80b8f231de71.bindPopup(popup_d48e116601c173dd7b3ccc124c60293b)
+        ;
+
+        
+    
+    
+            var circle_marker_78732f4b2562e77385eae23db631776e = L.circleMarker(
+                [28.55830197, -80.57735648],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_eac0bf533c384bcc2bf1875e7f41a8c4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9b76b598814eef118cbf55af70284165 = $(`<div id="html_9b76b598814eef118cbf55af70284165" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_eac0bf533c384bcc2bf1875e7f41a8c4.setContent(html_9b76b598814eef118cbf55af70284165);
+            
+        
+
+        circle_marker_78732f4b2562e77385eae23db631776e.bindPopup(popup_eac0bf533c384bcc2bf1875e7f41a8c4)
+        ;
+
+        
+    
+    
+            var circle_marker_32df9cc59ddacbb42906a570ef1e818b = L.circleMarker(
+                [28.558837868384863, -80.57535648000001],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_47eada6a2ff3f90525e2b8533afdaf4e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a3fa41be75923e126c9c314516bdfc48 = $(`<div id="html_a3fa41be75923e126c9c314516bdfc48" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_47eada6a2ff3f90525e2b8533afdaf4e.setContent(html_a3fa41be75923e126c9c314516bdfc48);
+            
+        
+
+        circle_marker_32df9cc59ddacbb42906a570ef1e818b.bindPopup(popup_47eada6a2ff3f90525e2b8533afdaf4e)
+        ;
+
+        
+    
+    
+            var circle_marker_066e681d6476e8a825c0568eaaf03762 = L.circleMarker(
+                [28.56030197, -80.57389237838487],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_9c141e4325cd420620d170ccb6f4e7fa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8f21762e31bdaec675167dbfdb5402e1 = $(`<div id="html_8f21762e31bdaec675167dbfdb5402e1" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_9c141e4325cd420620d170ccb6f4e7fa.setContent(html_8f21762e31bdaec675167dbfdb5402e1);
+            
+        
+
+        circle_marker_066e681d6476e8a825c0568eaaf03762.bindPopup(popup_9c141e4325cd420620d170ccb6f4e7fa)
+        ;
+
+        
+    
+    
+            var circle_marker_1f260675818325b3f369f372af939aef = L.circleMarker(
+                [28.56230197, -80.57175648],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_ef7a26b9aa6e6f21128fff3aa5599b49 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_57676bea1b20908189626da9361b487b = $(`<div id="html_57676bea1b20908189626da9361b487b" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_ef7a26b9aa6e6f21128fff3aa5599b49.setContent(html_57676bea1b20908189626da9361b487b);
+            
+        
+
+        circle_marker_1f260675818325b3f369f372af939aef.bindPopup(popup_ef7a26b9aa6e6f21128fff3aa5599b49)
+        ;
+
+        
+    
+    
+            var circle_marker_c2928a5aef02e48b93b280078916bb2e = L.circleMarker(
+                [28.56510197, -80.57250673773882],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_ba11155e1314f54c3bbd2239f2bd72e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41bf4eedacfceb13f3dbc0a5bc6983b2 = $(`<div id="html_41bf4eedacfceb13f3dbc0a5bc6983b2" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_ba11155e1314f54c3bbd2239f2bd72e2.setContent(html_41bf4eedacfceb13f3dbc0a5bc6983b2);
+            
+        
+
+        circle_marker_c2928a5aef02e48b93b280078916bb2e.bindPopup(popup_ba11155e1314f54c3bbd2239f2bd72e2)
+        ;
+
+        
+    
+    
+            var circle_marker_f6f117891779e866dd8f605a8ad75f7c = L.circleMarker(
+                [28.567151712261193, -80.57455648000001],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_b4703103e6203ad86e2aa6fe35132c64 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d35774a09e9f6757d73af4fb31257b18 = $(`<div id="html_d35774a09e9f6757d73af4fb31257b18" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_b4703103e6203ad86e2aa6fe35132c64.setContent(html_d35774a09e9f6757d73af4fb31257b18);
+            
+        
+
+        circle_marker_f6f117891779e866dd8f605a8ad75f7c.bindPopup(popup_b4703103e6203ad86e2aa6fe35132c64)
+        ;
+
+        
+    
+    
+            var circle_marker_8a6a2da963dc21e6f7a8826809c41729 = L.circleMarker(
+                [28.56790197, -80.57735648],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_adadfd86e235b3b58c1447014cf88dd9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2e25b2aa55a50afa1db695cb33962baa = $(`<div id="html_2e25b2aa55a50afa1db695cb33962baa" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_adadfd86e235b3b58c1447014cf88dd9.setContent(html_2e25b2aa55a50afa1db695cb33962baa);
+            
+        
+
+        circle_marker_8a6a2da963dc21e6f7a8826809c41729.bindPopup(popup_adadfd86e235b3b58c1447014cf88dd9)
+        ;
+
+        
+    
+    
+            var circle_marker_162032764996c8990afe2e9ab9a1d9c3 = L.circleMarker(
+                [28.567151712261193, -80.58015648],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_9dbce8761956b9d0102d5ac75672b2d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d0d0502fb6e1131c7755b751b73f564 = $(`<div id="html_4d0d0502fb6e1131c7755b751b73f564" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_9dbce8761956b9d0102d5ac75672b2d5.setContent(html_4d0d0502fb6e1131c7755b751b73f564);
+            
+        
+
+        circle_marker_162032764996c8990afe2e9ab9a1d9c3.bindPopup(popup_9dbce8761956b9d0102d5ac75672b2d5)
+        ;
+
+        
+    
+    
+            var circle_marker_d0156d987660eb2a544a9d20689e92ce = L.circleMarker(
+                [28.56510197, -80.58220622226119],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_fac3c121eb99ffe7297fe24bd20f019c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6addc338f4653132c5468ad7c398ada8 = $(`<div id="html_6addc338f4653132c5468ad7c398ada8" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Success</div>`)[0];
+                popup_fac3c121eb99ffe7297fe24bd20f019c.setContent(html_6addc338f4653132c5468ad7c398ada8);
+            
+        
+
+        circle_marker_d0156d987660eb2a544a9d20689e92ce.bindPopup(popup_fac3c121eb99ffe7297fe24bd20f019c)
+        ;
+
+        
+    
+    
+            var circle_marker_fe312c3bf2b658416b53a9a1cef40d04 = L.circleMarker(
+                [28.56230197, -80.58295648],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_b0aea6f8d881ceeb4eae6ad9106988ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e679bd65435b7c96070304202c315f54 = $(`<div id="html_e679bd65435b7c96070304202c315f54" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Success</div>`)[0];
+                popup_b0aea6f8d881ceeb4eae6ad9106988ff.setContent(html_e679bd65435b7c96070304202c315f54);
+            
+        
+
+        circle_marker_fe312c3bf2b658416b53a9a1cef40d04.bindPopup(popup_b0aea6f8d881ceeb4eae6ad9106988ff)
+        ;
+
+        
+    
+    
+            var circle_marker_bc82470d03f7cd115bd8f822844fded0 = L.circleMarker(
+                [28.55950197, -80.58220622226119],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_0f7b9dacab64ce9016dfaedf3813024b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf600c02c1a379596811ecd4aa20deed = $(`<div id="html_cf600c02c1a379596811ecd4aa20deed" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_0f7b9dacab64ce9016dfaedf3813024b.setContent(html_cf600c02c1a379596811ecd4aa20deed);
+            
+        
+
+        circle_marker_bc82470d03f7cd115bd8f822844fded0.bindPopup(popup_0f7b9dacab64ce9016dfaedf3813024b)
+        ;
+
+        
+    
+    
+            var circle_marker_3c03ac7932b828a5c0cbbd9066976847 = L.circleMarker(
+                [28.557452227738807, -80.58015648],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_0f882b1f7b9e81bac2594f1ca89cd695 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c5e3d10e3686a56d541919899e27742 = $(`<div id="html_9c5e3d10e3686a56d541919899e27742" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Success</div>`)[0];
+                popup_0f882b1f7b9e81bac2594f1ca89cd695.setContent(html_9c5e3d10e3686a56d541919899e27742);
+            
+        
+
+        circle_marker_3c03ac7932b828a5c0cbbd9066976847.bindPopup(popup_0f882b1f7b9e81bac2594f1ca89cd695)
+        ;
+
+        
+    
+    
+            var circle_marker_0a5d0f1859f1675ccaf5ea566f5e31c0 = L.circleMarker(
+                [28.55670197, -80.57735648],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_4820925a4ed820199e0fc12e28afe1dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc991e74e27e312c30054ffd7e51710f = $(`<div id="html_bc991e74e27e312c30054ffd7e51710f" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Success</div>`)[0];
+                popup_4820925a4ed820199e0fc12e28afe1dc.setContent(html_bc991e74e27e312c30054ffd7e51710f);
+            
+        
+
+        circle_marker_0a5d0f1859f1675ccaf5ea566f5e31c0.bindPopup(popup_4820925a4ed820199e0fc12e28afe1dc)
+        ;
+
+        
+    
+    
+            var circle_marker_10254a8a8ff3889fa52c048f4659c284 = L.circleMarker(
+                [28.557452227738807, -80.57455648000001],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_f0f31d86b003702bc5c41cfe92a8e22c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2a57842f07af5ac4666ebd76f214aeac = $(`<div id="html_2a57842f07af5ac4666ebd76f214aeac" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Success</div>`)[0];
+                popup_f0f31d86b003702bc5c41cfe92a8e22c.setContent(html_2a57842f07af5ac4666ebd76f214aeac);
+            
+        
+
+        circle_marker_10254a8a8ff3889fa52c048f4659c284.bindPopup(popup_f0f31d86b003702bc5c41cfe92a8e22c)
+        ;
+
+        
+    
+    
+            var circle_marker_950103e2b81ab7fafa1ead14057187e2 = L.circleMarker(
+                [28.55950197, -80.57250673773882],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_f47d95dfdca325dfaea08c83f16a4926 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_623eef548e92241881cd224faabc36a3 = $(`<div id="html_623eef548e92241881cd224faabc36a3" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Failure</div>`)[0];
+                popup_f47d95dfdca325dfaea08c83f16a4926.setContent(html_623eef548e92241881cd224faabc36a3);
+            
+        
+
+        circle_marker_950103e2b81ab7fafa1ead14057187e2.bindPopup(popup_f47d95dfdca325dfaea08c83f16a4926)
+        ;
+
+        
+    
+    
+            var circle_marker_53b9d05f9ca9c3251088fc1efcc6d3e0 = L.circleMarker(
+                [28.56230197, -80.57015648000001],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_d6052736432db168a38e6abc02214b88 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_83acc3c9999cdf65761ef7af5abf6351 = $(`<div id="html_83acc3c9999cdf65761ef7af5abf6351" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Success</div>`)[0];
+                popup_d6052736432db168a38e6abc02214b88.setContent(html_83acc3c9999cdf65761ef7af5abf6351);
+            
+        
+
+        circle_marker_53b9d05f9ca9c3251088fc1efcc6d3e0.bindPopup(popup_d6052736432db168a38e6abc02214b88)
+        ;
+
+        
+    
+    
+            var circle_marker_03a8fcfca86e01fef9479679263a3d59 = L.circleMarker(
+                [28.56590197, -80.57112109709276],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_8e79ae0b18a9aa010b3a74cb4233aef3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a7254fd948404f75ac658aa569bc7b17 = $(`<div id="html_a7254fd948404f75ac658aa569bc7b17" style="width: 100.0%; height: 100.0%;">CCAFS LC-40 — Success</div>`)[0];
+                popup_8e79ae0b18a9aa010b3a74cb4233aef3.setContent(html_a7254fd948404f75ac658aa569bc7b17);
+            
+        
+
+        circle_marker_03a8fcfca86e01fef9479679263a3d59.bindPopup(popup_8e79ae0b18a9aa010b3a74cb4233aef3)
+        ;
+
+        
+    
+    
+            var circle_marker_041c7b2c9b3fd947ba8ef5822692620c = L.circleMarker(
+                [28.56943256290725, -80.57322002999999],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_2917368306e4b7a8874f805f5e5632a7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_407f233753e91d62de7d51465e4eeb81 = $(`<div id="html_407f233753e91d62de7d51465e4eeb81" style="width: 100.0%; height: 100.0%;">CCAFS SLC-40 — Success</div>`)[0];
+                popup_2917368306e4b7a8874f805f5e5632a7.setContent(html_407f233753e91d62de7d51465e4eeb81);
+            
+        
+
+        circle_marker_041c7b2c9b3fd947ba8ef5822692620c.bindPopup(popup_2917368306e4b7a8874f805f5e5632a7)
+        ;
+
+        
+    
+    
+            var circle_marker_32774f4564487ba618c07dc9f5f7b875 = L.circleMarker(
+                [28.57039718, -80.57682003],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_7e41c8099e865740aa34f3ebf4d3528a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9e34956129d2f5beb06fe0d3936fda04 = $(`<div id="html_9e34956129d2f5beb06fe0d3936fda04" style="width: 100.0%; height: 100.0%;">CCAFS SLC-40 — Success</div>`)[0];
+                popup_7e41c8099e865740aa34f3ebf4d3528a.setContent(html_9e34956129d2f5beb06fe0d3936fda04);
+            
+        
+
+        circle_marker_32774f4564487ba618c07dc9f5f7b875.bindPopup(popup_7e41c8099e865740aa34f3ebf4d3528a)
+        ;
+
+        
+    
+    
+            var circle_marker_e9e53a285173efc3c94453edbc60604a = L.circleMarker(
+                [28.56943256290725, -80.58042003],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_4ae53e1c3d925f88a6867e39b8b4ba1f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b391c1fe7fb1eab0c200acfaaac2fed4 = $(`<div id="html_b391c1fe7fb1eab0c200acfaaac2fed4" style="width: 100.0%; height: 100.0%;">CCAFS SLC-40 — Failure</div>`)[0];
+                popup_4ae53e1c3d925f88a6867e39b8b4ba1f.setContent(html_b391c1fe7fb1eab0c200acfaaac2fed4);
+            
+        
+
+        circle_marker_e9e53a285173efc3c94453edbc60604a.bindPopup(popup_4ae53e1c3d925f88a6867e39b8b4ba1f)
+        ;
+
+        
+    
+    
+            var circle_marker_2776c122bc03b0a7d8af3f138e72efac = L.circleMarker(
+                [28.56679718, -80.58305541290724],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_bebbbd122abdbaa35bb2003f402baa97 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52abbd6aa8a395734043f2e833f556ce = $(`<div id="html_52abbd6aa8a395734043f2e833f556ce" style="width: 100.0%; height: 100.0%;">CCAFS SLC-40 — Failure</div>`)[0];
+                popup_bebbbd122abdbaa35bb2003f402baa97.setContent(html_52abbd6aa8a395734043f2e833f556ce);
+            
+        
+
+        circle_marker_2776c122bc03b0a7d8af3f138e72efac.bindPopup(popup_bebbbd122abdbaa35bb2003f402baa97)
+        ;
+
+        
+    
+    
+            var circle_marker_d2175fb189ea10bf05e883d8d143db20 = L.circleMarker(
+                [28.56319718, -80.58402002999999],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_3e7638963b1b46ea2017cff28e1a4619 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_268b55f67ac013d1bbd15ad67b062ff1 = $(`<div id="html_268b55f67ac013d1bbd15ad67b062ff1" style="width: 100.0%; height: 100.0%;">CCAFS SLC-40 — Failure</div>`)[0];
+                popup_3e7638963b1b46ea2017cff28e1a4619.setContent(html_268b55f67ac013d1bbd15ad67b062ff1);
+            
+        
+
+        circle_marker_d2175fb189ea10bf05e883d8d143db20.bindPopup(popup_3e7638963b1b46ea2017cff28e1a4619)
+        ;
+
+        
+    
+    
+            var circle_marker_87ab97849a21d673ea5353c916e3370f = L.circleMarker(
+                [28.55959718, -80.58305541290724],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_77107bc8a9b12c7d573c71cf4cc390d2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46e597ef853e4087096d8f39ebbf0461 = $(`<div id="html_46e597ef853e4087096d8f39ebbf0461" style="width: 100.0%; height: 100.0%;">CCAFS SLC-40 — Success</div>`)[0];
+                popup_77107bc8a9b12c7d573c71cf4cc390d2.setContent(html_46e597ef853e4087096d8f39ebbf0461);
+            
+        
+
+        circle_marker_87ab97849a21d673ea5353c916e3370f.bindPopup(popup_77107bc8a9b12c7d573c71cf4cc390d2)
+        ;
+
+        
+    
+    
+            var circle_marker_5521971c7d888ea7b970826c5253354d = L.circleMarker(
+                [28.55696179709275, -80.58042003],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 3}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+        var popup_03a44fe4d49690907871b7b860c57778 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_19a5fc58e388bf9daf049048b4bad1cb = $(`<div id="html_19a5fc58e388bf9daf049048b4bad1cb" style="width: 100.0%; height: 100.0%;">CCAFS SLC-40 — Failure</div>`)[0];
+                popup_03a44fe4d49690907871b7b860c57778.setContent(html_19a5fc58e388bf9daf049048b4bad1cb);
+            
+        
+
+        circle_marker_5521971c7d888ea7b970826c5253354d.bindPopup(popup_03a44fe4d49690907871b7b860c57778)
+        ;
+
+        
+    
+    
+            var marker_11ae18adb156070d45a9d43e5dda20b3 = L.marker(
+                [28.56230197, -80.57735648],
+                {
+}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+            var div_icon_a51d4dd1b3dede57c590b2feb9da4ae8 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px; font-weight:700; color:#0b1f3a;background:rgba(255,255,255,0.9); padding:2px 5px; border:1px solid #0b1f3a;border-radius:3px; display:inline-block\"\u003eCCAFS LC-40\u003c/div\u003e",
+  "iconSize": [240, 36],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_11ae18adb156070d45a9d43e5dda20b3.setIcon(div_icon_a51d4dd1b3dede57c590b2feb9da4ae8);
+            
+    
+            var marker_48c807cd44857f0982b5437b9a065d4c = L.marker(
+                [28.56319718, -80.57682003],
+                {
+}
+            ).addTo(map_0315fa9877c59b1532485103c8c02203);
+        
+    
+            var div_icon_a7cadf39b7fbdfafaffe9f37b1e23684 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:13px; font-weight:700; color:#0b1f3a;background:rgba(255,255,255,0.9); padding:2px 5px; border:1px solid #0b1f3a;border-radius:3px; display:inline-block\"\u003eCCAFS SLC-40\u003c/div\u003e",
+  "iconSize": [240, 36],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_48c807cd44857f0982b5437b9a065d4c.setIcon(div_icon_a7cadf39b7fbdfafaffe9f37b1e23684);
+            
+</script>
+</html>

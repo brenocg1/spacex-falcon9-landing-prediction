@@ -1,0 +1,12 @@
+{
+  "unique_launch_sites": "SELECT DISTINCT Launch_Site FROM SPACEXTBL",
+  "cca_sites": "SELECT * FROM SPACEXTBL WHERE Launch_Site LIKE 'CCA%' LIMIT 5",
+  "nasa_total_payload": "SELECT SUM(PAYLOAD_MASS__KG_) AS total_payload\nFROM SPACEXTBL WHERE Customer LIKE '%NASA%'",
+  "avg_payload_f9_v1_1": "SELECT AVG(PAYLOAD_MASS__KG_) AS avg_payload\nFROM SPACEXTBL WHERE Booster_Version LIKE 'F9 v1.1%'",
+  "first_successful_ground_landing": "SELECT MIN(Date) AS first_date FROM SPACEXTBL\nWHERE Landing_Outcome = 'Success (ground pad)'",
+  "drone_ship_4000_6000": "SELECT Booster_Version FROM SPACEXTBL\nWHERE Landing_Outcome = 'Success (drone ship)'\n  AND PAYLOAD_MASS__KG_ BETWEEN 4000 AND 6000",
+  "mission_outcomes": "SELECT Mission_Outcome, COUNT(*) AS count\nFROM SPACEXTBL GROUP BY Mission_Outcome",
+  "max_payload_boosters": "SELECT Booster_Version FROM SPACEXTBL\nWHERE PAYLOAD_MASS__KG_ = (SELECT MAX(PAYLOAD_MASS__KG_) FROM SPACEXTBL)",
+  "failed_2015": "SELECT Booster_Version, Launch_Site, Landing_Outcome\nFROM SPACEXTBL WHERE Landing_Outcome = 'Failure (drone ship)'\n  AND substr(Date,1,4) = '2015'",
+  "rank_landing_2010_2017": "SELECT Landing_Outcome, COUNT(*) AS count FROM SPACEXTBL\nWHERE Date BETWEEN '2010-06-04' AND '2017-03-20'\nGROUP BY Landing_Outcome ORDER BY count DESC"
+}
