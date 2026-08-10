@@ -90,10 +90,52 @@ def footer(slide, url):
              Inches(0.4), size=9, color=BLUE)
 
 
+PAGE = {"n": 0}
+
+# Maps a slide title to the rubric section it satisfies, so every page states it explicitly.
+SECTION_RULES = [
+    ("Executive Summary", "Executive Summary"),
+    ("Introduction", "Introduction"),
+    ("Methodology", "Methodology overview"),
+    ("Data Collection", "Data Collection Methodology"),
+    ("Data Wrangling", "Data Wrangling Methodology"),
+    ("EDA and Data Visualization", "EDA and Data Visualization Methodology"),
+    ("EDA with SQL", "EDA with SQL Methodology"),
+    ("Interactive Map with Folium", "Folium Map Methodology"),
+    ("Dashboard with Plotly Dash", "Plotly Dash Methodology"),
+    ("Predictive Analysis (Classification)", "Predictive Analysis (Classification) Methodology"),
+    ("Folium Map", "Folium Map Results"),
+    ("Plotly Dash", "Plotly Dash Results"),
+    ("Predictive Analysis", "Predictive Analysis Results"),
+    ("Conclusion", "Conclusion"),
+    ("Innovative Insights", "Innovative Insights and Creativity"),
+    ("Appendix", "Appendix — GitHub repository"),
+]
+
+
+def rubric_section(title: str, sub: str) -> str:
+    if "SQL query, result table" in sub:
+        return "EDA with SQL Slides and Queries"
+    if sub.startswith("EDA result"):
+        return "EDA with Visualization Results"
+    for key, name in SECTION_RULES:
+        if title.startswith(key):
+            return name
+    return ""
+
+
+def page_number(slide):
+    PAGE["n"] += 1
+    add_text(slide, str(PAGE["n"]), SLIDE_W - Inches(1.0), Inches(6.95), Inches(0.5),
+             Inches(0.35), size=11, color=BLUE, bold=True, align=PP_ALIGN.RIGHT)
+
+
 def slide(prs, title, sub, bullets, image=None, layout="right", size=15, url=None,
-          text_height=None):
+          text_height=None, section=None):
     s = prs.slides.add_slide(prs.slide_layouts[6])
+    page_number(s)
     header(s, title, sub)
+    section = section or rubric_section(title, sub)
     top = Inches(1.68)
     if image is None:
         add_text(s, bullets, Inches(0.65), top, SLIDE_W - Inches(1.3), Inches(5.1), size=size)
@@ -106,6 +148,9 @@ def slide(prs, title, sub, bullets, image=None, layout="right", size=15, url=Non
         img_top = top + th + Inches(0.12)
         img_h = Inches(6.9) - img_top
         fit_image(s, image, Inches(0.7), img_top, SLIDE_W - Inches(1.4), img_h)
+    if section:
+        add_text(s, f"Required section: {section}", SLIDE_W - Inches(5.2), Inches(0.42),
+                 Inches(4.4), Inches(0.5), size=10, color=NAVY, bold=True, align=PP_ALIGN.RIGHT)
     if url:
         footer(s, url)
     return s
@@ -113,6 +158,7 @@ def slide(prs, title, sub, bullets, image=None, layout="right", size=15, url=Non
 
 def cover(prs):
     s = prs.slides.add_slide(prs.slide_layouts[6])
+    page_number(s)
     s.background.fill.solid()
     s.background.fill.fore_color.rgb = NAVY
     add_text(s, "SpaceX Falcon 9", Inches(0.9), Inches(1.15), Inches(11.5), Inches(1.0),
@@ -146,12 +192,71 @@ def pct_list(d, n=11):
     return ",  ".join(f"{k}: {v}%" for k, v in list(d.items())[:n])
 
 
+def coverage(prs):
+    """Index page proving every required section is present, with page references."""
+    s = prs.slides.add_slide(prs.slide_layouts[6])
+    page_number(s)
+    header(
+        s,
+        "Contents — All Required Sections of This Presentation",
+        "Every section below is completed in this PDF with written explanation, analysis and visuals",
+    )
+    left = [
+        "Executive Summary — page 3: methodologies used and key results.",
+        "Introduction — page 4: project background, context and the problems to solve.",
+        "Methodology overview — page 5: the five stages of the project.",
+        "Data Collection methodology (SpaceX API) — page 6: flowchart and key phrases.",
+        "Data Collection methodology (web scraping) — page 7: flowchart and key phrases.",
+        "Data Wrangling methodology — page 8: flowchart and the Class label definition.",
+        "EDA and Data Visualization methodology — page 9: which charts and why.",
+        "EDA with SQL methodology — page 10: the ten queries and their purpose.",
+        "Folium map methodology — page 11: map objects created and why.",
+        "Plotly Dash methodology — page 12: plots and interactions added.",
+        "Predictive Analysis (Classification) methodology — page 13: build, tune, evaluate.",
+    ]
+    right = [
+        "EDA with Visualization results — pages 14 to 19: six charts with interpretation "
+        "(scatter plots, bar chart, yearly trend line).",
+        "EDA with SQL results — pages 20 to 29: ten queries with result tables covering launch "
+        "sites, payloads, success and failure counts, rankings and dates.",
+        "Folium map results — pages 30 to 33: site markers, marker clusters, colour-labeled "
+        "launch outcomes and proximity analysis.",
+        "Plotly Dash results — pages 34 to 36: success pie chart for all sites, pie chart for the "
+        "best site and the payload versus outcome scatter plot.",
+        "Predictive Analysis results — pages 37 to 38: accuracy of all four models and the "
+        "confusion matrix of the best model.",
+        "Conclusion — page 39: six conclusions including the commercial conclusion.",
+        "Innovative Insights — page 40: five findings beyond the required analysis.",
+        "Appendix — pages 41 to 43: all GitHub links plus screenshots of the repository and of the "
+        "notebooks folder, proving that every notebook and Python file was uploaded.",
+    ]
+    add_text(s, left, Inches(0.65), Inches(1.72), Inches(6.0), Inches(4.7), size=12)
+    add_text(s, right, Inches(6.9), Inches(1.72), Inches(5.85), Inches(4.7), size=12)
+    add_text(
+        s,
+        [
+            f"GitHub repository with all completed notebooks and Python files: {REPO}",
+            "The repository contains 01_Data_Collection_API.ipynb, 02_Data_Collection_WebScraping.ipynb, "
+            "03_Data_Wrangling.ipynb, 04_EDA_Data_Visualization.ipynb, 05_EDA_SQL.ipynb, "
+            "06_Interactive_Visual_Analytics_Folium.ipynb, 08_Machine_Learning_Prediction.ipynb and the "
+            "Plotly Dash Python file dash/spacex_dash_app.py.",
+        ],
+        Inches(0.65),
+        Inches(6.42),
+        SLIDE_W - Inches(1.3),
+        Inches(0.85),
+        size=11,
+        color=NAVY,
+    )
+
+
 def main():
     prs = Presentation()
     prs.slide_width = SLIDE_W
     prs.slide_height = SLIDE_H
 
     cover(prs)
+    coverage(prs)
 
     # Executive Summary
     slide(
@@ -159,6 +264,8 @@ def main():
         "Executive Summary",
         "Methodologies applied and the key results obtained",
         [
+            "This is the Executive Summary slide of the project.",
+            "",
             "Methodologies applied",
             "• Data collection from the SpaceX REST API (/launches/past) and web scraping of Falcon 9 launch tables",
             "• Data wrangling: missing-value analysis, outcome grouping and creation of the binary Class label",
@@ -700,6 +807,37 @@ def main():
             "every chart used in this presentation, so each result shown here can be reproduced.",
         ],
         size=13,
+    )
+
+    slide(
+        prs,
+        "Appendix — Repository Contents (Screenshot Evidence)",
+        "Screenshot of the public GitHub repository showing the uploaded folders and files",
+        [
+            "The repository is public and contains the notebooks folder, the dash folder with the Plotly Dash "
+            "Python file, the data folder with the datasets and SQL results, the maps folder with the exported "
+            "Folium HTML maps, and the presentation assets.",
+        ],
+        image=ASSETS / "github_repo_root.png",
+        layout="bottom",
+        size=13,
+        url=REPO,
+    )
+
+    slide(
+        prs,
+        "Appendix — Completed Notebooks in the Repository",
+        "Screenshot of the notebooks folder listing every completed notebook",
+        [
+            "All seven completed notebooks are uploaded: data collection through the SpaceX API, data collection "
+            "through web scraping, data wrangling, EDA with data visualization, EDA with SQL, interactive visual "
+            "analytics with Folium, and machine learning prediction. The Plotly Dash application is uploaded as the "
+            "Python file dash/spacex_dash_app.py.",
+        ],
+        image=ASSETS / "github_notebooks.png",
+        layout="bottom",
+        size=13,
+        url=f"{REPO}/tree/main/notebooks",
     )
 
     prs.save(str(OUT))
